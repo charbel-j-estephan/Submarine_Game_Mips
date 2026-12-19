@@ -1,4 +1,6 @@
 🐟 Submarine Game in MIPS Assembly
+
+> Full case study with photos and results: [Submarine Game on charbel-j-estephan.com](https://charbel-j-estephan.com/projects/submarine-game). Built by [Charbel J. Estephan](https://charbel-j-estephan.com).
 Welcome to our submarine game built entirely using MIPS assembly language on the MARS simulator! This project was created as a fun and educational challenge to push our understanding of low-level programming concepts.
 
 🎮 Game Overview
